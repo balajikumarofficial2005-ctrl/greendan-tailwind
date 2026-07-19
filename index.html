@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-6 py-4 shadow-md bg-green-700">
+        <h1 class="text-white text-2xl font-bold">🌿 Greenden</h1>
+        <ul class="hidden md:flex gap-6 text-white font-medium">
+            <li><a href="#home" class="hover:text-green-200">Home</a></li>
+            <li><a href="#products" class="hover:text-green-200">Products</a></li>
+            <li><a href="#contact" class="hover:text-green-200">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="py-16 px-6 bg-green-50">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold mb-4">Bring Nature Home</h2>
+                <p class="text-gray-600 mb-6">
+                    Greenden is your one-stop shop for beautiful, easy-to-care-for indoor plants.
+                    Whether you're a beginner or a plant lover, we have something for everyone.
+                </p>
+                <a href="#products" class="bg-green-600 text-white px-6 py-2 rounded hover:bg-green-700">Shop Now</a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1493957988430-a5f2e15f39a3?auto=format&fit=crop&w=700&q=80"
+                    alt="plants" class="rounded-lg shadow-lg w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="py-14 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-10">Why Choose Us?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 border rounded-lg shadow-sm">
+                    <p class="text-3xl mb-2">🌱</p>
+                    <h3 class="font-semibold text-lg mb-2">Easy to Care</h3>
+                    <p class="text-gray-600 text-sm">Every plant comes with simple care instructions.</p>
+                </div>
+                <div class="p-6 border rounded-lg shadow-sm">
+                    <p class="text-3xl mb-2">🚚</p>
+                    <h3 class="font-semibold text-lg mb-2">Safe Delivery</h3>
+                    <p class="text-gray-600 text-sm">Packed carefully so your plant reaches safely.</p>
+                </div>
+                <div class="p-6 border rounded-lg shadow-sm">
+                    <p class="text-3xl mb-2">♻️</p>
+                    <h3 class="font-semibold text-lg mb-2">Eco Friendly</h3>
+                    <p class="text-gray-600 text-sm">We use sustainable pots and soil for all our plants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 px-6 bg-gray-50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-10">Our Products</h2>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+                <div class="bg-white rounded-lg shadow p-4">
+                    <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=500&q=80"
+                        class="w-full h-40 object-cover rounded mb-3" alt="Monstera">
+                    <h3 class="font-semibold">Monstera Plant</h3>
+                    <p class="text-gray-500 text-sm mb-2">Low light, easy care</p>
+                    <p class="font-bold text-green-700">₹899</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-4">
+                    <img src="https://images.unsplash.com/photo-1463154545680-d59320fd685d?auto=format&fit=crop&w=500&q=80"
+                        class="w-full h-40 object-cover rounded mb-3" alt="Snake plant">
+                    <h3 class="font-semibold">Snake Plant</h3>
+                    <p class="text-gray-500 text-sm mb-2">Purifies air, very hardy</p>
+                    <p class="font-bold text-green-700">₹549</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-4">
+                    <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=500&q=80"
+                        class="w-full h-40 object-cover rounded mb-3" alt="Fiddle leaf fig">
+                    <h3 class="font-semibold">Fiddle Leaf Fig</h3>
+                    <p class="text-gray-500 text-sm mb-2">Needs bright light</p>
+                    <p class="font-bold text-green-700">₹1299</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-4">
+                    <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=500&q=80"
+                        class="w-full h-40 object-cover rounded mb-3" alt="Succulents">
+                    <h3 class="font-semibold">Succulent Set</h3>
+                    <p class="text-gray-500 text-sm mb-2">Good for desk/table</p>
+                    <p class="font-bold text-green-700">₹649</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-4">
+                    <img src="https://images.unsplash.com/photo-1524863479829-916d8e77f114?auto=format&fit=crop&w=500&q=80"
+                        class="w-full h-40 object-cover rounded mb-3" alt="Planter">
+                    <h3 class="font-semibold">Terracotta Pot</h3>
+                    <p class="text-gray-500 text-sm mb-2">Handmade, 8 inch</p>
+                    <p class="font-bold text-green-700">₹450</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-4">
+                    <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=500&q=80"
+                        class="w-full h-40 object-cover rounded mb-3" alt="Peace lily">
+                    <h3 class="font-semibold">Peace Lily</h3>
+                    <p class="text-gray-500 text-sm mb-2">Low light, purifies air</p>
+                    <p class="font-bold text-green-700">₹699</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-10">Contact Us</h2>
+
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <div>
+                    <p class="mb-4"><strong>Address:</strong> 42 Palm Grove Road, Salem, Tamil Nadu</p>
+                    <p class="mb-4"><strong>Phone:</strong> +91 98765 43210</p>
+                    <p class="mb-4"><strong>Email:</strong> hello@greenden.in</p>
+                    <p class="mb-4"><strong>Working Hours:</strong> Mon - Sat, 9 AM to 7 PM</p>
+                </div>
+
+                <form class="bg-gray-50 p-6 rounded-lg shadow">
+                    <div class="mb-4">
+                        <label class="block mb-1 font-medium">Name</label>
+                        <input type="text" placeholder="Your name" class="w-full border rounded px-3 py-2">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block mb-1 font-medium">Email</label>
+                        <input type="email" placeholder="Your email" class="w-full border rounded px-3 py-2">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block mb-1 font-medium">Message</label>
+                        <textarea rows="4" placeholder="Write your message here"
+                            class="w-full border rounded px-3 py-2"></textarea>
+                    </div>
+                    <button type="button" class="bg-green-600 text-white w-full py-2 rounded hover:bg-green-700">Send
+                        Message</button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-800 text-white text-center py-6">
+        <p>&copy; 2026 Greenden. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
